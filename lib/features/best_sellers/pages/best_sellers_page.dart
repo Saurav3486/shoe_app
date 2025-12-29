@@ -10,7 +10,7 @@ class BestSellersPage extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final controller = Get.put(BestSellersController());
+    final controller = Get.find<BestSellersController>();
     final theme = Theme.of(context);
     final isDark = theme.brightness == Brightness.dark;
 

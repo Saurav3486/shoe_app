@@ -10,10 +10,7 @@ class FavoritePage extends GetView<FavoriteController> {
 
   @override
   Widget build(BuildContext context) {
-    // Ensure controller is registered
-    if (!Get.isRegistered<FavoriteController>()) {
-      Get.put(FavoriteController());
-    }
+    // Controller is injected via binding
 
     final theme = Theme.of(context);
     final isDark = theme.brightness == Brightness.dark;

@@ -16,7 +16,7 @@ class HomePage extends StatefulWidget {
 }
 
 class _HomePageState extends State<HomePage> {
-  final HomeController _controller = HomeController();
+  final HomeController _controller = Get.find<HomeController>();
   String _currentAddress = "Loading...";
 
   @override
@@ -40,10 +40,7 @@ class _HomePageState extends State<HomePage> {
 
   @override
   Widget build(BuildContext context) {
-    // Ensure CartController is registered
-    if (!Get.isRegistered<CartController>()) {
-      Get.put(CartController());
-    }
+    // CartController is injected via HomeBinding
 
     // Determine screen size for responsiveness if needed, but standard layout works.
     final theme = Theme.of(context);

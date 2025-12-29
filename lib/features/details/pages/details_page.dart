@@ -19,9 +19,9 @@ class DetailsPage extends StatefulWidget {
 }
 
 class _DetailsPageState extends State<DetailsPage> {
-  final DetailsController _controller = DetailsController();
-  final CartController _cartController = Get.put(CartController());
-  final FavoriteController _favoriteController = Get.put(FavoriteController());
+  final DetailsController _controller = Get.find<DetailsController>();
+  final CartController _cartController = Get.find<CartController>();
+  final FavoriteController _favoriteController = Get.find<FavoriteController>();
   late ShoeModel shoe;
   double _sliderValue = 0.5;
   int _selectedSizeIndex = 2; // Default to 40

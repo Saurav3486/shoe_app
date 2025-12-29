@@ -12,9 +12,7 @@ class CheckoutPage extends GetView<CheckoutController> {
   @override
   Widget build(BuildContext context) {
     // If not registered by route, put it here
-    final CheckoutController controller = Get.isRegistered<CheckoutController>()
-        ? Get.find<CheckoutController>()
-        : Get.put(CheckoutController());
+    final CheckoutController controller = Get.find<CheckoutController>();
 
     // Force refresh arguments when page is rebuilt/navigated to
     controller.loadArguments();

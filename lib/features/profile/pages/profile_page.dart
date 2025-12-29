@@ -14,7 +14,7 @@ class ProfilePage extends StatelessWidget {
     const textColor = Colors.white;
 
     // Inject Controller
-    final profileController = Get.put(ProfileController());
+    final profileController = Get.find<ProfileController>();
 
     return Scaffold(
       backgroundColor: backgroundColor,
@@ -110,7 +110,9 @@ class ProfilePage extends StatelessWidget {
               // Sign Out
               Divider(color: Colors.white.withOpacity(0.2), endIndent: 180),
               const SizedBox(height: 20),
-              _buildMenuItem(context, Icons.logout, 'Sign Out', () {}),
+              _buildMenuItem(context, Icons.logout, 'Sign Out', () {
+                Navigator.pushNamed(context, NameRoutes.signIn);
+              }),
               const SizedBox(height: 20),
             ],
           ),

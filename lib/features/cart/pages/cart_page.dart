@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:test/core/constants/app_color.dart';
-import 'package:test/core/constants/app_string.dart';
 import 'package:test/features/cart/controller/cart_controller.dart';
 import 'package:test/routes/name_routes.dart';
 
@@ -10,11 +9,7 @@ class CartPage extends GetView<CartController> {
 
   @override
   Widget build(BuildContext context) {
-    // Ensure controller is registered if not already
-    // (It should be via binding, but this is a safety check if navigated without binding)
-    if (!Get.isRegistered<CartController>()) {
-      Get.put(CartController());
-    }
+    // Controller is injected via binding
 
     final theme = Theme.of(context);
     final isDark = theme.brightness == Brightness.dark;

@@ -13,4 +13,9 @@ class AppString {
   static const String addToCart = 'Add To Cart';
   static const String size = 'Size';
   static const String gallery = 'Gallery';
+
+  // Onboarding Strings
+  static const String startJourneyWithNike = 'Start Journey\nWith Nike';
+  static const String fashionableCollection =
+      'Smart, Gorgeous & Fashionable\nCollection';
 }

@@ -9,4 +9,8 @@ class NameRoutes {
   static const String search = '/search';
   static const String profile = '/profile';
   static const String profileDetails = '/profileDetails';
+  static const String signIn = '/signIn';
+  static const String createAccount = '/createAccount';
+  static const String recoveryPassword = '/recoveryPassword';
+  static const String onboarding = '/onboarding';
 }

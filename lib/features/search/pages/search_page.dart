@@ -8,7 +8,7 @@ class SearchPage extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final controller = Get.put(app_search.SearchController());
+    final controller = Get.find<app_search.SearchController>();
     final theme = Theme.of(context);
     final isDark = theme.brightness == Brightness.dark;
 

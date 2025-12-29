@@ -41,6 +41,13 @@ dependencies:
   flutter_map: ^8.2.2
   latlong2: ^0.9.1
   http: ^1.6.0
+  shared_preferences: ^2.5.4
+  smooth_page_indicator: ^2.0.1
+  flutter_screenutil: ^5.9.3
+  flutter_svg: ^2.2.3
+  dio: ^5.9.0
+  logger: ^2.6.2
+  pretty_dio_logger: ^1.4.0
 
 dev_dependencies:
   flutter_test:

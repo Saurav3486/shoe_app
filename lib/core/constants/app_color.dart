@@ -17,4 +17,11 @@ class AppColor {
   static const Color subTextDark = Color(0xFFA0A0A0);
 
   static const Color accentBlue = Color(0xFF5B9EE1);
+
+  // Onboarding Colors
+  static const Color colorA4CDF6 = Color(0xFFA4CDF6);
+  static const Color appBlue = primaryBlue;
+  static const Color secondary = darkBlue;
+  static const Color color707B81 = subTextLight;
+  static const Color colorF2F2F2 = Color(0xFFF2F2F2);
 }
