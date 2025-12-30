@@ -48,6 +48,7 @@ class _SignInPageState extends State<SignInPage> {
 
     final controller = Get.find<AuthController>();
     controller.login(_email.text, _password.text);
+    Get.toNamed(NameRoutes.home);
   }
 
   @override

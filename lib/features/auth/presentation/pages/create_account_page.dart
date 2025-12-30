@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:get/get_core/src/get_main.dart';
+import 'package:get/get_navigation/src/extension_navigation.dart';
 import '../../../../routes/name_routes.dart';
 import '../widgets/rounded_input.dart';
 
@@ -57,9 +59,7 @@ class _CreateAccountPageState extends State<CreateAccountPage> {
     ).showSnackBar(const SnackBar(content: Text('Account created (demo)')));
 
     // after success navigate / close as needed
-    if (Navigator.canPop(context)) {
-      Navigator.pop(context);
-    }
+    Get.toNamed(NameRoutes.home);
   }
 
   @override

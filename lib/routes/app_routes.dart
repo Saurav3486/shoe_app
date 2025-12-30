@@ -1,5 +1,6 @@
 import 'package:get/get.dart';
 import 'package:test/features/details/pages/details_page.dart';
+import 'package:test/features/home/pages/home_page.dart';
 import 'package:test/features/onboarding/pages/onboarding_page.dart';
 import 'package:test/features/home/pages/zoom_drawer_page.dart';
 import 'package:test/features/cart/pages/cart_page.dart';
@@ -32,7 +33,7 @@ class AppPages {
   static final routes = <GetPage>[
     GetPage(
       name: NameRoutes.home,
-      page: () => const ZoomDrawerPage(),
+      page: () => const HomePage(),
       binding: HomeBinding(),
     ),
     GetPage(

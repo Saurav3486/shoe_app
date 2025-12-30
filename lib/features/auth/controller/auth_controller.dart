@@ -1,5 +1,4 @@
 import 'package:get/get.dart';
-import 'package:dio/dio.dart';
 import 'package:test/core/constants/api_endpoints.dart';
 import 'package:test/core/network/dio_client.dart';
 import 'package:test/core/services/logger_service.dart';
